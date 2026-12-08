@@ -1,0 +1,285 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: #1d1b2f;
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.button {
+    display: inline-block;
+    background-color: #ff4f81;
+    color: #fff;
+    padding: 14px 32px;
+    border: none;
+    border-radius: 32px;
+    font-family: inherit;
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button:hover {
+    background-color: #ff6f98;
+}
+
+/* Cabeçalho */
+.header {
+    background-color: #1d1b2f;
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo {
+    color: #ffd166;
+    font-weight: 800;
+    font-size: 24px;
+}
+
+.header__menu {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.header__menu a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.header__cta {
+    background-color: #ff4f81;
+    padding: 8px 16px;
+    border-radius: 16px;
+}
+
+/* Destaque */
+.hero {
+    background: linear-gradient(135deg, #3a1c71, #d76d77, #ffaf7b);
+    color: #fff;
+    padding: 120px 0;
+    text-align: center;
+}
+
+.hero__date {
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.hero__title {
+    font-size: 56px;
+    font-weight: 800;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero__text {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 24px auto 40px;
+    line-height: 1.6;
+}
+
+/* Seções */
+.section {
+    padding: 80px 0;
+}
+
+.section--dark {
+    background-color: #1d1b2f;
+    color: #fff;
+}
+
+.section--highlight {
+    background-color: #fff3d6;
+}
+
+.section__title {
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+
+/* Sobre */
+.sobre {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.sobre__texto p {
+    line-height: 1.7;
+    margin-bottom: 12px;
+}
+
+.sobre__info {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.sobre__card {
+    background-color: #f4f1ff;
+    border-radius: 16px;
+    padding: 24px 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sobre__numero {
+    font-size: 28px;
+    font-weight: 800;
+    color: #ff4f81;
+}
+
+/* Programação */
+.programacao {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.programacao__item {
+    border-left: 4px solid #ffd166;
+    padding-left: 16px;
+}
+
+.programacao__hora {
+    display: block;
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffd166;
+    margin-bottom: 8px;
+}
+
+/* Local */
+.local {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 48px;
+    align-items: center;
+}
+
+.local p {
+    line-height: 1.7;
+}
+
+.local__endereco {
+    margin-top: 16px;
+    font-weight: 600;
+}
+
+.local__mapa {
+    height: 260px;
+    border-radius: 16px;
+    background: repeating-linear-gradient(45deg, #ece8ff 0 20px, #f7f5ff 20px 40px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #6b6890;
+    font-weight: 600;
+}
+
+/* Ingresso */
+.ingresso {
+    text-align: center;
+}
+
+.ingresso__form {
+    margin-top: 32px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.ingresso__form input {
+    padding: 14px 16px;
+    border: 1px solid #d9cfa8;
+    border-radius: 32px;
+    font-family: inherit;
+    font-size: 16px;
+    min-width: 240px;
+}
+
+/* Rodapé */
+.footer {
+    background-color: #1d1b2f;
+    color: #bdbad6;
+    text-align: center;
+    padding: 24px 16px;
+    font-size: 14px;
+}
+
+/* Tablet */
+@media (max-width: 1023px) {
+    .hero__title {
+        font-size: 44px;
+    }
+
+    .programacao {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Celular */
+@media (max-width: 767px) {
+    .header__content {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .header__menu {
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 80px 0;
+    }
+
+    .hero__title {
+        font-size: 32px;
+    }
+
+    .sobre,
+    .local,
+    .programacao {
+        grid-template-columns: 1fr;
+    }
+
+    .ingresso__form {
+        flex-direction: column;
+    }
+
+    .ingresso__form input {
+        min-width: 0;
+    }
+}
