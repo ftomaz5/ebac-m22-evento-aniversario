@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Festa 11 de Dezembro - Aniversário do Flávio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__content">
+            <span class="header__logo">11.12</span>
+            <nav>
+                <ul class="header__menu">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#programacao">Programação</a></li>
+                    <li><a href="#local">Local</a></li>
+                    <li><a href="#ingresso" class="header__cta">Ingresso</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero__content">
+            <p class="hero__date">11 de dezembro</p>
+            <h1 class="hero__title">Festa de aniversário do Flávio</h1>
+            <p class="hero__text">Uma noite com música, comida boa e os amigos reunidos para comemorar mais um ano.</p>
+            <a href="#ingresso" class="button">Garanta seu ingresso</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="section">
+        <div class="container sobre">
+            <div class="sobre__texto">
+                <h2 class="section__title">Sobre o evento</h2>
+                <p>Dia 11 de dezembro é dia de celebrar. A festa reúne família e amigos em uma noite descontraída, com DJ, open food e muitos momentos para lembrar.</p>
+                <p>O evento é fictício e foi criado como exercício de landing page responsiva.</p>
+            </div>
+            <ul class="sobre__info">
+                <li class="sobre__card">
+                    <span class="sobre__numero">11/12</span>
+                    <span>Data</span>
+                </li>
+                <li class="sobre__card">
+                    <span class="sobre__numero">20h</span>
+                    <span>Início</span>
+                </li>
+                <li class="sobre__card">
+                    <span class="sobre__numero">150</span>
+                    <span>Convidados</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="programacao" class="section section--dark">
+        <div class="container">
+            <h2 class="section__title">Programação</h2>
+            <ul class="programacao">
+                <li class="programacao__item">
+                    <span class="programacao__hora">20h00</span>
+                    <p>Recepção dos convidados e welcome drink</p>
+                </li>
+                <li class="programacao__item">
+                    <span class="programacao__hora">21h00</span>
+                    <p>Jantar e música ao vivo</p>
+                </li>
+                <li class="programacao__item">
+                    <span class="programacao__hora">23h00</span>
+                    <p>Parabéns e bolo</p>
+                </li>
+                <li class="programacao__item">
+                    <span class="programacao__hora">23h30</span>
+                    <p>Pista de dança com DJ até o fim da noite</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="local" class="section">
+        <div class="container local">
+            <div>
+                <h2 class="section__title">Local</h2>
+                <p>Espaço de eventos fictício, com estacionamento, área coberta e acessibilidade.</p>
+                <p class="local__endereco">Rua da Festa, 1112 - Centro</p>
+            </div>
+            <div class="local__mapa">
+                <span>Mapa do local</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="ingresso" class="section section--highlight">
+        <div class="container ingresso">
+            <h2 class="section__title">Ingresso</h2>
+            <p>Confirme sua presença e garanta o seu lugar. As vagas são limitadas.</p>
+            <form class="ingresso__form">
+                <input type="text" name="nome" placeholder="Seu nome" required>
+                <input type="email" name="email" placeholder="Seu e-mail" required>
+                <button type="submit" class="button">Confirmar presença</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>Evento fictício - Exercício do módulo 22 da EBAC | Flávio Tomaz</p>
+    </footer>
+</body>
+</html>
